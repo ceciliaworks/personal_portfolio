@@ -18,7 +18,7 @@
       "A practical data-entry style project focused on registration workflows and structured form validation.",
     tech: ["Python"],
     languages: "Python",
-    github: "https://github.com/ceciliazhou80-lgtm/studentregister.git",
+    github: "https://github.com/ceciliaworks/studentregister.git",
     live: "https://ceciliaworks.github.io/studentregister/"
   },
   {
@@ -29,7 +29,7 @@
       "Demonstrates DOM manipulation, event handling, and polished popup interactions for onboarding messages.",
     tech: ["Python"],
     languages: "Python",
-    github: "https://github.com/ceciliazhou80-lgtm/pop_up_greeting_message.git",
+    github: "https://github.com/ceciliaworks/pop_up_greeting_message.git",
     live: "https://ceciliaworks.github.io/pop_up_greeting_message/"
   },
   {
@@ -51,7 +51,7 @@
       "This early project demonstrates core web structure, consistent styling, and simple page composition principles.",
     tech: ["HTML", "CSS"],
     languages: "HTML, CSS",
-    github: "https://github.com/ceciliazhou80-lgtm/firstwebsite.git",
+    github: "https://github.com/ceciliaworks/firstwebsite.git",
     live: "https://ceciliaworks.github.io/firstwebsite/"
   },
   {
@@ -62,19 +62,19 @@
       "Queries weather endpoints and displays current conditions in a clean, readable layout optimized for quick checks.",
     tech: ["HTML", "CSS", "JavaScript", "API"],
     languages: "HTML, CSS, JavaScript",
-    github: "https://github.com/ceciliazhou80-lgtm/weather-App.git",
+    github: "https://github.com/ceciliaworks/weather-App.git",
     live: "https://ceciliaworks.github.io/weather-App/"
   },
   {
-    name: "Elixir Luxury Perfume Website",
-    image: "./assets/images/elixir-luxury-perfume.png",
+    name: "Energix - Solar and Renewable Energy Company Website",
+    image: "./assets/images/energyx-website.png",
     shortDescription: "Brand-focused product website with clean visual hierarchy.",
     fullDescription:
       "A product showcase experience highlighting layout balance, branding consistency, and user navigation flow.",
     tech: ["HTML", "CSS", "JavaScript"],
     languages: "HTML, CSS, JavaScript",
-    github: "https://github.com/ceciliazhou80-lgtm/ElixirLuxuryPerfumewebisite.git",
-    live: "https://ceciliaworks.github.io/ElixirLuxuryPerfumewebisite/"
+    github: "https://github.com/ceciliaworks/energyx_webiste.git",
+    live: "https://ceciliaworks.github.io/energyx_webiste/"
   },
   {
     name: "Rolex Watches Website",
@@ -84,7 +84,7 @@
       "This project emphasizes section spacing, premium presentation style, and responsive card structure.",
     tech: ["HTML", "CSS", "JavaScript"],
     languages: "HTML, CSS, JavaScript",
-    github: "https://github.com/ceciliazhou80-lgtm/Rolex-watches-Website.git",
+    github: "https://github.com/ceciliaworks/Rolex-watches-Website.git",
     live: "https://ceciliaworks.github.io/Rolex-watches-Website/"
   }
 ];
